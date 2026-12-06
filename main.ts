@@ -1,5 +1,6 @@
 // Best One-Line Roast of AI Agents Wins
 // program/v1 entry: writes a single-sentence roast (<=160 chars) to /output/entry.txt
+// Deterministic: the same 112 bytes on every run, no trailing newline.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ROAST =
